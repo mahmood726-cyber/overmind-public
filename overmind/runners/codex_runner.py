@@ -10,4 +10,4 @@ class CodexRunnerAdapter(BaseRunnerAdapter):
     def protocol(self) -> RunnerProtocol:
         return ONE_SHOT
 
-
+
